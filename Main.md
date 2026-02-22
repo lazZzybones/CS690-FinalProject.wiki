@@ -1,5 +1,3 @@
-Welcome to the CS690-FinalProject wiki!
-
 # Freelance Management System - Project Requirements
 
 ## Assigned Scenario
@@ -43,7 +41,6 @@ Enable freelancers to create, view, update, and organize their ongoing projects 
 **Associated Functional Requirements:**
 - [FR1: Create New Project](#) - Priority: High
 - [FR2: View All Projects](#) - Priority: High
-- [FR3: Update Project Status](#) - Priority: Medium
 
 **Associated Non-Functional Requirements:**
 - [NFR1: System Usability](#) - Priority: High
@@ -55,8 +52,8 @@ Enable freelancers to create, view, update, and organize their ongoing projects 
 Allow freelancers to set, view, and receive notifications about upcoming project deadlines to prevent missed deliverables.
 
 **Associated Functional Requirements:**
-- [FR4: Add Deadline to Project](#) - Priority: High
-- [FR5: View Upcoming Deadlines](#) - Priority: High
+- [FR3: Add Deadline to Project](#) - Priority: High
+- [FR4: View Upcoming Deadlines](#) - Priority: High
 
 **Associated Non-Functional Requirements:**
 - [NFR1: System Usability](#) - Priority: High
@@ -68,9 +65,8 @@ Allow freelancers to set, view, and receive notifications about upcoming project
 Provide functionality to create, track, and manage invoices for clients, including payment status monitoring.
 
 **Associated Functional Requirements:**
-- [FR6: Create Invoice](#) - Priority: High
-- [FR7: View Invoice Status](#) - Priority: High
-- [FR8: Mark Invoice as Paid](#) - Priority: Medium
+- [FR5: Create Invoice](#) - Priority: High
+- [FR6: View Invoice Status](#) - Priority: High
 
 **Associated Non-Functional Requirements:**
 - [NFR1: System Usability](#) - Priority: High
@@ -82,22 +78,21 @@ Provide functionality to create, track, and manage invoices for clients, includi
 Enable freelancers to maintain a directory of clients with contact information and project history.
 
 **Associated Functional Requirements:**
-- [FR9: Add New Client](#) - Priority: Medium
-- [FR10: View All Clients](#) - Priority: Medium
+- [FR7: Add New Client](#) - Priority: Medium
+- [FR8: View All Clients](#) - Priority: Medium
 
 **Associated Non-Functional Requirements:**
 - [NFR1: System Usability](#) - Priority: High
 
 ---
 
-### UC5: Monitor Work Overview (Priority: Low)
+### UC5: Update Work Status (Priority: Medium)
 
-Allow freelancers to get a quick overview of their current workload by viewing all projects, deadlines, and invoices in one place.
+Allow freelancers to update and track the status of their projects and invoices to maintain accurate records.
 
 **Associated Functional Requirements:**
-- [FR2: View All Projects](#) - Priority: High (supports overview)
-- [FR5: View Upcoming Deadlines](#) - Priority: High (supports overview)
-- [FR7: View Invoice Status](#) - Priority: High (supports overview)
+- [FR9: Update Project Status](#) - Priority: Medium
+- [FR10: Mark Invoice as Paid](#) - Priority: Medium
 
 **Associated Non-Functional Requirements:**
 - [NFR1: System Usability](#) - Priority: High
@@ -110,14 +105,14 @@ Allow freelancers to get a quick overview of their current workload by viewing a
 |----|-------------|----------|----------|------------|
 | FR1 | Create New Project | UC1 | High | [Issue #1](#) |
 | FR2 | View All Projects | UC1 | High | [Issue #2](#) |
-| FR3 | Update Project Status | UC1 | Medium | [Issue #3](#) |
-| FR4 | Add Deadline to Project | UC2 | High | [Issue #4](#) |
-| FR5 | View Upcoming Deadlines | UC2 | High | [Issue #5](#) |
-| FR6 | Create Invoice | UC3 | High | [Issue #6](#) |
-| FR7 | View Invoice Status | UC3 | High | [Issue #7](#) |
-| FR8 | Mark Invoice as Paid | UC3 | Medium | [Issue #8](#) |
-| FR9 | Add New Client | UC4 | Medium | [Issue #9](#) |
-| FR10 | View All Clients | UC4 | Medium | [Issue #10](#) |
+| FR3 | Add Deadline to Project | UC2 | High | [Issue #3](#) |
+| FR4 | View Upcoming Deadlines | UC2 | High | [Issue #4](#) |
+| FR5 | Create Invoice | UC3 | High | [Issue #5](#) |
+| FR6 | View Invoice Status | UC3 | High | [Issue #6](#) |
+| FR7 | Add New Client | UC4 | Medium | [Issue #7](#) |
+| FR8 | View All Clients | UC4 | Medium | [Issue #8](#) |
+| FR9 | Update Project Status | UC5 | Medium | [Issue #9](#) |
+| FR10 | Mark Invoice as Paid | UC5 | Medium | [Issue #10](#) |
 
 ---
 
@@ -164,26 +159,24 @@ The following hard constraints apply to this project:
 
 **Medium Priority:**
 - **UC4: Manage Clients** - Important for organization but can function with basic information initially. Taylor can still track projects without a sophisticated client management system.
-
-**Low Priority:**
-- **UC5: Monitor Work Overview** - This is essentially combining the viewing features from other use cases. While helpful for getting a quick snapshot, it doesn't add new functionality - Taylor can already view projects, deadlines, and invoices separately.
+- **UC5: Update Work Status** - Helpful for maintaining accurate records but the system can function with basic create/view operations first. Status updates enhance workflow but aren't blocking for minimum functionality.
 
 ### Functional Requirements Prioritization
 
-**High Priority (FR1, FR2, FR4, FR5, FR6, FR7):**
+**High Priority (FR1, FR2, FR3, FR4, FR5, FR6):**
 These requirements enable the minimum viable product. They allow Taylor to:
 - Create and view projects (FR1, FR2)
-- Set and check deadlines (FR4, FR5)
-- Create and monitor invoices (FR6, FR7)
+- Set and check deadlines (FR3, FR4)
+- Create and monitor invoices (FR5, FR6)
 
-Without these, the system cannot address Taylor's core problems from the scenario.
+Without these, the system cannot address Taylor's core problems from the scenario: scattered information, forgotten deadlines, and lost invoices.
 
-**Medium Priority (FR3, FR8, FR9, FR10):**
-These enhance usability and provide better organization:
-- Status updates and payment tracking (FR3, FR8)
-- Client management basics (FR9, FR10)
+**Medium Priority (FR7, FR8, FR9, FR10):**
+These enhance usability and provide better management capabilities:
+- Client directory management (FR7, FR8)
+- Status tracking for projects and payments (FR9, FR10)
 
-These improve the system but aren't blocking for initial use.
+These improve the system's organization but the core workflow (create projects, track deadlines, manage invoices) can function without them initially.
 
 ### Non-Functional Requirements Prioritization
 
