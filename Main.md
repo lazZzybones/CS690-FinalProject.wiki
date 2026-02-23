@@ -1,6 +1,32 @@
 Welcome to the CS690-FinalProject wiki!
 
-# Freelance Management System - Project Requirements
+## Freelance Management System - Project Requirements
+
+## Assigned Scenario
+
+### A Day in the Life of Taylor
+
+**Morning**
+
+Taylor starts the day with a coffee and a long to-do list for freelance projects. There's a logo design for one client, content writing for another, and an overdue invoice to send. "Where do I even start?" Taylor mutters, staring at the scribbled notes. Taylor grabs a notebook to organize tasks but gets distracted by an email asking for an update on a project.
+
+**Late Morning**
+
+After finishing a meeting with a new client, Taylor checks the calendar. There are deadlines looming, but which one comes first? Flipping through notes doesn't help much. "I really need to track these deadlines better," Taylor sighs, opening yet another blank spreadsheet that will likely remain unused.
+
+**Lunch**
+
+During lunch, Taylor chats with a friend who's also a freelancer. "I track all my tasks, deadlines, and payments in one place," the friend says. Taylor nods, thinking about how many invoices are still unpaid. "I should start tracking this stuff too," Taylor thinks but feels overwhelmed by the idea of managing everything manually.
+
+**Afternoon**
+
+Back at the desk, Taylor juggles three tasks at once: sending a draft to one client, brainstorming ideas for another, and replying to a third about a delayed payment. "Didn't I send that invoice last week?" Taylor wonders, scrolling through emails to check.
+
+**Evening**
+
+As the day winds down, Taylor looks at the scattered sticky notes and reminders on the desk. Some tasks are done, some are forgotten, and some have fallen through the cracks. "If only I had a way to stay on top of all this," Taylor mutters before calling it a night.
+
+---
 
 ## Business Requirement
 
@@ -15,11 +41,11 @@ Welcome to the CS690-FinalProject wiki!
 Enable freelancers to create, view, update, and organize their ongoing projects with associated client information and status tracking.
 
 **Associated Functional Requirements:**
-- [FR1: Create New Project](#) - Priority: High
-- [FR2: View All Projects](#) - Priority: High
+- [FR1: Create New Project](https://github.com/lazZzybones/CS690-FinalProject/issues/1) - Priority: High
+- [FR2: View All Projects](https://github.com/lazZzybones/CS690-FinalProject/issues/2) - Priority: High
 
 **Associated Non-Functional Requirements:**
-- [NFR1: System Usability](#) - Priority: High
+- [NFR1: System Usability](https://github.com/lazZzybones/CS690-FinalProject/issues/12) - Priority: High
 
 ---
 
@@ -28,11 +54,11 @@ Enable freelancers to create, view, update, and organize their ongoing projects 
 Allow freelancers to set, view, and receive notifications about upcoming project deadlines to prevent missed deliverables.
 
 **Associated Functional Requirements:**
-- [FR3: Add Deadline to Project](#) - Priority: High
-- [FR4: View Upcoming Deadlines](#) - Priority: High
+- [FR3: Add Deadline to Project](https://github.com/lazZzybones/CS690-FinalProject/issues/3) - Priority: High
+- [FR4: View Upcoming Deadlines](https://github.com/lazZzybones/CS690-FinalProject/issues/4) - Priority: High
 
 **Associated Non-Functional Requirements:**
-- [NFR1: System Usability](#) - Priority: High
+- [NFR1: System Usability](https://github.com/lazZzybones/CS690-FinalProject/issues/12) - Priority: High
 
 ---
 
@@ -41,11 +67,11 @@ Allow freelancers to set, view, and receive notifications about upcoming project
 Provide functionality to create, track, and manage invoices for clients, including payment status monitoring.
 
 **Associated Functional Requirements:**
-- [FR5: Create Invoice](#) - Priority: High
-- [FR6: View Invoice Status](#) - Priority: High
+- [FR5: Create Invoice](https://github.com/lazZzybones/CS690-FinalProject/issues/5) - Priority: High
+- [FR6: View Invoice Status](https://github.com/lazZzybones/CS690-FinalProject/issues/6) - Priority: High
 
 **Associated Non-Functional Requirements:**
-- [NFR1: System Usability](#) - Priority: High
+- [NFR1: System Usability](https://github.com/lazZzybones/CS690-FinalProject/issues/12) - Priority: High
 
 ---
 
@@ -54,11 +80,11 @@ Provide functionality to create, track, and manage invoices for clients, includi
 Enable freelancers to maintain a directory of clients with contact information and project history.
 
 **Associated Functional Requirements:**
-- [FR7: Add New Client](#) - Priority: Medium
-- [FR8: View All Clients](#) - Priority: Medium
+- [FR7: Add New Client](https://github.com/lazZzybones/CS690-FinalProject/issues/7) - Priority: Medium
+- [FR8: View All Clients](https://github.com/lazZzybones/CS690-FinalProject/issues/8) - Priority: Medium
 
 **Associated Non-Functional Requirements:**
-- [NFR1: System Usability](#) - Priority: High
+- [NFR1: System Usability](https://github.com/lazZzybones/CS690-FinalProject/issues/12) - Priority: High
 
 ---
 
@@ -67,11 +93,11 @@ Enable freelancers to maintain a directory of clients with contact information a
 Allow freelancers to update and track the status of their projects and invoices to maintain accurate records.
 
 **Associated Functional Requirements:**
-- [FR9: Update Project Status](#) - Priority: Medium
-- [FR10: Mark Invoice as Paid](#) - Priority: Medium
+- [FR9: Update Project Status](https://github.com/lazZzybones/CS690-FinalProject/issues/9) - Priority: Medium
+- [FR10: Mark Invoice as Paid](https://github.com/lazZzybones/CS690-FinalProject/issues/11) - Priority: Medium
 
 **Associated Non-Functional Requirements:**
-- [NFR1: System Usability](#) - Priority: High
+- [NFR1: System Usability](https://github.com/lazZzybones/CS690-FinalProject/issues/12) - Priority: High
 
 ---
 
@@ -79,16 +105,16 @@ Allow freelancers to update and track the status of their projects and invoices 
 
 | ID | Requirement | Use Case | Priority | Issue Link |
 |----|-------------|----------|----------|------------|
-| FR1 | Create New Project | UC1 | High | [Issue #1](#) |
-| FR2 | View All Projects | UC1 | High | [Issue #2](#) |
-| FR3 | Add Deadline to Project | UC2 | High | [Issue #3](#) |
-| FR4 | View Upcoming Deadlines | UC2 | High | [Issue #4](#) |
-| FR5 | Create Invoice | UC3 | High | [Issue #5](#) |
-| FR6 | View Invoice Status | UC3 | High | [Issue #6](#) |
-| FR7 | Add New Client | UC4 | Medium | [Issue #7](#) |
-| FR8 | View All Clients | UC4 | Medium | [Issue #8](#) |
-| FR9 | Update Project Status | UC5 | Medium | [Issue #9](#) |
-| FR10 | Mark Invoice as Paid | UC5 | Medium | [Issue #10](#) |
+| FR1 | Create New Project | UC1 | High | [Issue #1](https://github.com/lazZzybones/CS690-FinalProject/issues/1) |
+| FR2 | View All Projects | UC1 | High | [Issue #2](https://github.com/lazZzybones/CS690-FinalProject/issues/2) |
+| FR3 | Add Deadline to Project | UC2 | High | [Issue #3](https://github.com/lazZzybones/CS690-FinalProject/issues/3) |
+| FR4 | View Upcoming Deadlines | UC2 | High | [Issue #4](https://github.com/lazZzybones/CS690-FinalProject/issues/4) |
+| FR5 | Create Invoice | UC3 | High | [Issue #5](https://github.com/lazZzybones/CS690-FinalProject/issues/5) |
+| FR6 | View Invoice Status | UC3 | High | [Issue #6](https://github.com/lazZzybones/CS690-FinalProject/issues/6) |
+| FR7 | Add New Client | UC4 | Medium | [Issue #7](https://github.com/lazZzybones/CS690-FinalProject/issues/7) |
+| FR8 | View All Clients | UC4 | Medium | [Issue #8](https://github.com/lazZzybones/CS690-FinalProject/issues/8) |
+| FR9 | Update Project Status | UC5 | Medium | [Issue #9](https://github.com/lazZzybones/CS690-FinalProject/issues/9) |
+| FR10 | Mark Invoice as Paid | UC5 | Medium | [Issue #11](https://github.com/lazZzybones/CS690-FinalProject/issues/11) |
 
 ---
 
@@ -96,7 +122,7 @@ Allow freelancers to update and track the status of their projects and invoices 
 
 | ID | Requirement | Description | Priority | Issue Link |
 |----|-------------|-------------|----------|------------|
-| NFR1 | System Usability | The system must be intuitive and easy to navigate with clear menu options and minimal learning curve | High | [Issue #11](#) |
+| NFR1 | System Usability | The system must be intuitive and easy to navigate with clear menu options and minimal learning curve | High | [Issue #12](https://github.com/lazZzybones/CS690-FinalProject/issues/12) |
 
 ---
 
