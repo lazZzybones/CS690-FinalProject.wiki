@@ -116,7 +116,7 @@ The following hard constraints apply to this project:
 
 ## Prototype
 
-[Link to Prototype Page](Prototype.md) - Visual mockups of the console interface created in Excalidraw
+[Link to Prototype Page](Prototype) - Visual mockups of the console interface created in Excalidraw
 
 *The prototype demonstrates:*
 - Main menu navigation structure
