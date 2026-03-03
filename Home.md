@@ -138,9 +138,9 @@ The following hard constraints apply to this project:
 
 ---
 
-## Prototype
+## Prototype and User Interface
 
-[Link to Prototype Page](Prototype) - Visual mockups of the console interface created in Excalidraw
+[Link to Prototype Page](Prototype) - created in Excalidraw
 
 *The prototype demonstrates:*
 - Main menu navigation structure
@@ -148,6 +148,24 @@ The following hard constraints apply to this project:
 - Invoice management interface
 - Deadline tracking display
 - Report generation output
+
+---
+
+## Domain-Model
+
+[Link to Domain-Model Page](Domain‐Model) - created in Visual Paradigm
+
+---
+
+## Activity-Diagrams
+
+[Link to Activity-Diagrams Page](Activity‐Diagrams) - created in Visual Paradigm
+
+---
+
+## Architecture Diagram
+
+[Link to Architecture Diagram Page](Architecture-Diagram) - created in Excalidraw
 
 ---
 
