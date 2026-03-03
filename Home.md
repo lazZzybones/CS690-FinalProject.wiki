@@ -165,7 +165,7 @@ The following hard constraints apply to this project:
 
 ## Architecture-Diagram
 
-[Link to Architecture Diagram Page](Architecture‐Diagram) - created in Excalidraw
+[Link to Architecture-Diagram Page](Architecture‐Diagram) - created in Excalidraw
 
 ---
 
