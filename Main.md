@@ -1,4 +1,3 @@
-
 # Freelance Management System - Project Requirements
 
 ## Assigned Scenario
