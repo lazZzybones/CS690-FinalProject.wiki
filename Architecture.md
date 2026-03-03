@@ -1,6 +1,6 @@
 # Architecture
 
-![arch](https://github.com/user-attachments/assets/21d32e4f-4930-4d98-8798-2634accc90e0)
+<img width="1300" height="800" alt="image" src="https://github.com/user-attachments/assets/0455c39b-b03f-4bdf-84a4-adbbe91323d0" />
 
 ## 3-Layer Architecture
 
