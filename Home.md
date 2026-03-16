@@ -140,7 +140,7 @@ The following hard constraints apply to this project:
 
 ## Prototype and User Interface
 
-[Link to Prototype Page](Prototype) - created in Excalidraw
+[Link to Prototype Page](Prototype‐UI) - created in Excalidraw
 
 *The prototype demonstrates:*
 - Main menu navigation structure
