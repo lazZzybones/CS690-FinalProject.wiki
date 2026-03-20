@@ -7,11 +7,11 @@
 ## Requirements
 
 - **Operating System:** Windows, macOS, or Linux
-- **.NET SDK:** 10.0 or higher
+- **.NET SDK or Runtime:** 10.0 or higher
 
 ---
 
-## Step 1: Install .NET SDK
+## Step 1: Install .NET
 
 ### Check if installed:
 
@@ -21,11 +21,12 @@ dotnet --version
 
 If you see version 10.0 or higher, skip to Step 2.
 
-### Install .NET SDK:
+### Install .NET:
 
 Download from: https://dotnet.microsoft.com/download
 
-Choose **.NET SDK 10.0** for your operating system and install.
+- For **development:** Install **.NET SDK 10.0**
+- For **running only:** Install **.NET Runtime 10.0**
 
 ### Verify:
 
@@ -37,12 +38,11 @@ dotnet --version
 
 ## Step 2: Download the Application
 
-### Option A: From GitHub Release
+### Option A: From GitHub Release (Recommended)
 
-1. Go to: https://github.com/lazZzybones/CS690-FinalProject
-2. Click "Releases"
-3. Download **v1.0.0** source code (zip)
-4. Extract to your preferred location
+1. Go to: https://github.com/lazZzybones/CS690-FinalProject/releases
+2. Download **v1.0.0** 
+3. Extract the archive
 
 ### Option B: Clone Repository
 
@@ -53,30 +53,32 @@ cd CS690-FinalProject/FreelanceManagementSystem
 
 ---
 
-## Step 3: Navigate to Project
+## Step 3: Run the Application
 
-Open terminal and navigate to the folder:
-
-```bash
-cd path/to/FreelanceManagementSystem
-```
-
-The folder should contain:
-- `FreelanceManagementSystem.csproj`
-- `Program.cs`
-- `FreelanceManager.cs`
-- `Project.cs`
-- `Deadline.cs`
-
----
-
-## Step 4: Run the Application
+### Method 1: Using dotnet run (from source)
 
 ```bash
+cd FreelanceManagementSystem
 dotnet run
 ```
 
-That's it! The application will start.
+### Method 2: Using published version (from release)
+
+If you downloaded the published version:
+
+```bash
+cd FreelanceManagementSystem
+dotnet FreelanceManagementSystem.dll
+```
+
+### Method 3: Build and publish yourself
+
+```bash
+cd FreelanceManagementSystem
+dotnet publish -c Release
+cd bin/Release/net10.0/publish
+dotnet FreelanceManagementSystem.dll
+```
 
 ---
 
@@ -103,11 +105,11 @@ That's it! The application will start.
 
 ### "dotnet command not found"
 
-Install .NET SDK (see Step 1).
+Install .NET SDK or Runtime (see Step 1).
 
 ### "Could not find project file"
 
-Make sure you're in the correct folder with `FreelanceManagementSystem.csproj`.
+Make sure you're in the folder containing `FreelanceManagementSystem.csproj` or `FreelanceManagementSystem.dll`.
 
 ### Build errors
 
@@ -117,33 +119,47 @@ dotnet restore
 dotnet build
 ```
 
+### Permission denied (macOS/Linux)
+
+If running `.dll` file:
+
+```bash
+chmod +x FreelanceManagementSystem.dll
+dotnet FreelanceManagementSystem.dll
+```
+
 ---
 
-## Data Location
+## Data Storage
 
-Your data is saved in `projects.json` in the same folder as the application.
+Your projects are saved in `projects.json` in the same folder where you run the application.
 
 **To backup:** Copy `projects.json` to a safe location.
+
+**To restore:** Copy `projects.json` back to the application folder.
 
 ---
 
 ## Uninstalling
 
-Delete the `FreelanceManagementSystem` folder.
+Delete the application folder. That's it!
 
 ---
 
-## Quick Commands
+## Quick Reference
 
 ```bash
-# Navigate to project
-cd FreelanceManagementSystem
-
-# Run
+# Run from source code
 dotnet run
 
-# Build only
+# Run from published DLL
+dotnet FreelanceManagementSystem.dll
+
+# Build the project
 dotnet build
+
+# Publish the project
+dotnet publish -c Release
 
 # Clean build files
 dotnet clean
