@@ -26,6 +26,11 @@ As the day winds down, Taylor looks at the scattered sticky notes and reminders 
 
 ---
 
+## Documentation
+
+- [User Documentation](https://github.com/lazZzybones/CS690-FinalProject/wiki/User-Documentation)
+- [Development Documentation](https://github.com/lazZzybones/CS690-FinalProject/wiki/Development-Documentation)
+- [Deployment Documentation](https://github.com/lazZzybones/CS690-FinalProject/wiki/Deployment-Documentation)
 
 ---
 
