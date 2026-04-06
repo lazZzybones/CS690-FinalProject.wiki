@@ -1,37 +1,52 @@
-# User Documentation
+# User Documentation - v2.0.0
 
-**Version:** 1.0.0
+**Freelance Management System**
 
 ---
 
 ## Overview
 
-Freelance Management System helps you organize projects and track deadlines in a simple console interface.
+Freelance Management System helps you organize projects, clients, invoices, and deadlines in a simple console interface.
 
 ---
 
 ## Getting Started
 
-When you start the application, you'll see:
+When you start the application:
+
+```bash
+cd FreelanceManagementSystem
+dotnet run
+```
+
+You'll see:
 
 ```
 ╔═══════════════════════════════════════════════════════════════════════════╗
-║                                                                           ║
-║        FREELANCE MANAGEMENT SYSTEM v1.0.0                                ║
-║        Organize your projects, deadlines, and clients                    ║
-║                                                                           ║
+║        FREELANCE MANAGEMENT SYSTEM v2.0.0                                ║
+║        Organize projects, clients, invoices, and deadlines               ║
 ╚═══════════════════════════════════════════════════════════════════════════╝
 
 ┌─────────────────────────────────────────┐
 │           MAIN MENU                     │
 ├─────────────────────────────────────────┤
+│ PROJECTS                                │
 │ 1. Create New Project                   │
 │ 2. View All Projects                    │
 │ 3. Add Deadline to Project              │
-│ 4. Exit                                 │
+│ 4. View Upcoming Deadlines              │
+│ 9. Update Project Status                │
+├─────────────────────────────────────────┤
+│ CLIENTS                                 │
+│ 5. Add New Client                       │
+│ 6. View All Clients                     │
+├─────────────────────────────────────────┤
+│ INVOICES                                │
+│ 7. Create Invoice                       │
+│ 8. View Invoice Status                  │
+├─────────────────────────────────────────┤
+│ 0. Exit                                 │
 └─────────────────────────────────────────┘
-
-Select an option: _
 ```
 
 ---
@@ -44,41 +59,22 @@ Add a new project to your system.
 
 **Steps:**
 1. Select option `1` from main menu
-2. Enter project name (required)
-3. Enter client name (required)
+2. Choose client from list (or add client first with option 5)
+3. Enter project name
 4. Enter description (optional)
 
 **Example:**
-
 ```
-Select an option: 1
+Available Clients:
+1. John Doe (Acme Corp)
+2. Jane Smith (Tech Co)
 
-┌─────────────────────────────────────────┐
-│      CREATE NEW PROJECT                 │
-└─────────────────────────────────────────┘
-
+Select client number: 1
 Project Name: Website Redesign
-Client Name: Acme Corp
 Description: Update company website with new branding
 
 ✓ Project created successfully!
-
-╔══════════════════════════════════════════════════════════════════
-║ PROJECT DETAILS
-╠══════════════════════════════════════════════════════════════════
-║ ID:          a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6
-║ Name:        Website Redesign
-║ Client:      Acme Corp
-║ Description: Update company website with new branding
-║ Status:      In Progress
-║ Created:     2026-03-20 14:30
-║ Deadline:    Not set
-╚══════════════════════════════════════════════════════════════════
-
-Press any key to continue...
 ```
-
-The project is saved automatically to `projects.json`.
 
 ---
 
@@ -90,51 +86,15 @@ See all your projects.
 1. Select option `2` from main menu
 2. View the list
 
-**Example with no projects:**
-
+**Example:**
 ```
-Select an option: 2
-
-⚠ No projects found. Create your first project!
-
-Press any key to continue...
-```
-
-**Example with projects:**
-
-```
-Select an option: 2
-
 ╔══════════════════════════════════════════════════════════════════
 ║ ALL PROJECTS (3 total)
 ╠══════════════════════════════════════════════════════════════════
-║ 1. [a1b2c3d4] Website Redesign | Client: Acme Corp | Status: In Progress | Deadline: 2026-04-15
-║ 2. [e5f6g7h8] Mobile App | Client: TechStart | Status: In Progress | No deadline
-║ 3. [i9j0k1l2] Logo Design | Client: Brand Co | Status: In Progress | Deadline: 2026-03-25
+║ 1. [a1b2c3d4] Website Redesign | Client: John Doe | Status: In Progress
+║ 2. [e5f6g7h8] Mobile App | Client: Jane Smith | Status: In Progress
+║ 3. [i9j0k1l2] Logo Design | Client: John Doe | Status: Completed
 ╚══════════════════════════════════════════════════════════════════
-
-Press Enter to view details of a project (or any other key to return): _
-```
-
-**Viewing project details:**
-
-```
-Press Enter to view details of a project (or any other key to return): [Enter]
-Enter project number: 1
-
-╔══════════════════════════════════════════════════════════════════
-║ PROJECT DETAILS
-╠══════════════════════════════════════════════════════════════════
-║ ID:          a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6
-║ Name:        Website Redesign
-║ Client:      Acme Corp
-║ Description: Update company website with new branding
-║ Status:      In Progress
-║ Created:     2026-03-20 14:30
-║ Deadline:    2026-04-15 - Final delivery to client
-╚══════════════════════════════════════════════════════════════════
-
-Press any key to continue...
 ```
 
 ---
@@ -145,25 +105,14 @@ Set a deadline for a project.
 
 **Steps:**
 1. Select option `3` from main menu
-2. Choose project number from the list
-3. Enter deadline date as `yyyy-MM-dd`
+2. Choose project number
+3. Enter deadline date as `yyyy-MM-dd` (e.g., `2026-04-15`)
 4. Enter deadline description
 
 **Example:**
-
 ```
-Select an option: 3
-
-┌─────────────────────────────────────────┐
-│      ADD DEADLINE TO PROJECT            │
-└─────────────────────────────────────────┘
-
-╔══════════════════════════════════════════════════════════════════
-║ ALL PROJECTS (2 total)
-╠══════════════════════════════════════════════════════════════════
-║ 1. [a1b2c3d4] Website Redesign | Client: Acme Corp | Status: In Progress | No deadline
-║ 2. [e5f6g7h8] Mobile App | Client: TechStart | Status: In Progress | No deadline
-╚══════════════════════════════════════════════════════════════════
+1. Website Redesign
+2. Mobile App
 
 Select project number: 1
 Deadline date (yyyy-MM-dd): 2026-04-15
@@ -171,194 +120,332 @@ Deadline description: Final delivery to client
 
 ✓ Deadline added to project 'Website Redesign'
   Due: 2026-04-15 - Final delivery to client
-
-Press any key to continue...
 ```
 
-**Error example (invalid date):**
+**Note:** Date must be today or in the future.
 
+---
+
+### 4. View Upcoming Deadlines (FR4) - NEW in v2.0.0
+
+See all deadlines sorted by date with status indicators.
+
+**Steps:**
+1. Select option `4` from main menu
+2. View all deadlines
+
+**Example:**
 ```
-Select project number: 1
-Deadline date (yyyy-MM-dd): 2026/04/15
-
-⚠ Invalid date format. Please use yyyy-MM-dd.
-
-Press any key to continue...
+╔══════════════════════════════════════════════════════════════════
+║ UPCOMING DEADLINES (3 total)
+╠══════════════════════════════════════════════════════════════════
+║ 2026-04-10 | Website Redesign | Final delivery [3 days left]
+║ 2026-04-15 | Mobile App | Beta release [8 days left]
+║ 2026-04-05 | Logo Design | Client presentation [OVERDUE by 1 day]
+╚══════════════════════════════════════════════════════════════════
 ```
 
-**Error example (past date):**
+**Features:**
+- Sorted by due date (earliest first)
+- Overdue deadlines shown in **red**
+- Days remaining/overdue displayed
+- Shows project name and deadline description
 
+---
+
+### 5. Add New Client (FR7) - NEW in v2.0.0
+
+Add clients to your database.
+
+**Steps:**
+1. Select option `5` from main menu
+2. Enter client name (required)
+3. Enter email (required)
+4. Enter phone
+5. Enter company
+
+**Example:**
 ```
-Select project number: 1
-Deadline date (yyyy-MM-dd): 2026-01-15
+Client Name: John Doe
+Email: john@example.com
+Phone: 123-456-7890
+Company: Acme Corp
 
-❌ Error: Deadline date cannot be in the past.
+✓ Client added successfully!
 
-Press any key to continue...
+╔══════════════════════════════════════════════════════════════════
+║ CLIENT DETAILS
+╠══════════════════════════════════════════════════════════════════
+║ ID:       a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6
+║ Name:     John Doe
+║ Company:  Acme Corp
+║ Email:    john@example.com
+║ Phone:    123-456-7890
+║ Added:    2026-04-06
+╚══════════════════════════════════════════════════════════════════
 ```
 
 ---
 
-### 4. Exit Application
+### 6. View All Clients (FR8) - NEW in v2.0.0
+
+View your client database.
+
+**Steps:**
+1. Select option `6` from main menu
+2. View all clients
 
 **Example:**
-
 ```
-Select an option: 4
-
-╔═══════════════════════════════════════════════════════════════════════════╗
-║  Thank you for using Freelance Management System!                        ║
-║  Your data has been saved.                                                ║
-╚═══════════════════════════════════════════════════════════════════════════╝
+╔══════════════════════════════════════════════════════════════════
+║ ALL CLIENTS (3 total)
+╠══════════════════════════════════════════════════════════════════
+║ 1. [a1b2c3d4] John Doe | Acme Corp | john@example.com | 123-456-7890
+║ 2. [e5f6g7h8] Jane Smith | Tech Co | jane@tech.com | 987-654-3210
+║ 3. [i9j0k1l2] Bob Wilson | Design Inc | bob@design.com | 555-1234
+╚══════════════════════════════════════════════════════════════════
 ```
 
-All your data is automatically saved to `projects.json`.
+---
+
+### 7. Create Invoice (FR5) - NEW in v2.0.0
+
+Generate invoices for your projects.
+
+**Steps:**
+1. Select option `7` from main menu
+2. Choose project number
+3. Enter invoice amount
+4. Enter due date
+
+**Example:**
+```
+1. Website Redesign
+2. Mobile App
+
+Select project number: 1
+Invoice amount: $1500
+Due date (yyyy-MM-dd): 2026-05-01
+
+✓ Invoice created successfully!
+
+╔══════════════════════════════════════════════════════════════════
+║ INVOICE DETAILS
+╠══════════════════════════════════════════════════════════════════
+║ Invoice #:  INV-202604-0001
+║ Amount:     $1500.00
+║ Issue Date: 2026-04-06
+║ Due Date:   2026-05-01
+║ Status:     UNPAID
+║ Project ID: a1b2c3d4...
+║ Client ID:  e5f6g7h8...
+╚══════════════════════════════════════════════════════════════════
+```
+
+**Features:**
+- Auto-generated invoice numbers (format: INV-YYYYMM-XXXX)
+- Automatic issue date (today)
+- Due date validation (must be today or future)
+- Amount validation (must be > 0)
+
+---
+
+### 8. View Invoice Status (FR6) - NEW in v2.0.0
+
+Track all invoices and their payment status.
+
+**Steps:**
+1. Select option `8` from main menu
+2. View all invoices with status
+
+**Example:**
+```
+╔══════════════════════════════════════════════════════════════════
+║ ALL INVOICES (4 total)
+╠══════════════════════════════════════════════════════════════════
+║ 1. [INV-202604-0001] $1500.00 | Due: 2026-05-01 | UNPAID
+║ 2. [INV-202604-0002] $2000.00 | Due: 2026-04-15 | UNPAID
+║ 3. [INV-202603-0001] $1000.00 | Due: 2026-04-01 | PAID
+║ 4. [INV-202603-0002] $500.00  | Due: 2026-03-15 | OVERDUE (22 days)
+╠══════════════════════════════════════════════════════════════════
+║ PAID: $1000.00 | UNPAID: $4000.00
+╚══════════════════════════════════════════════════════════════════
+```
+
+**Status Colors:**
+- **Green** - PAID
+- **Yellow** - UNPAID (not overdue)
+- **Red** - OVERDUE
+
+**Financial Summary:**
+- Total paid invoices
+- Total unpaid invoices
+- Outstanding amount
+
+---
+
+### 9. Update Project Status (FR9) - NEW in v2.0.0
+
+Change the status of your projects.
+
+**Steps:**
+1. Select option `9` from main menu
+2. Choose project number
+3. Select new status
+
+**Example:**
+```
+1. Website Redesign (Current: In Progress)
+2. Mobile App (Current: In Progress)
+
+Select project number: 1
+
+Available statuses:
+1. In Progress
+2. Completed
+3. On Hold
+4. Cancelled
+
+Select new status: 2
+
+✓ Project status updated to: Completed
+```
+
+**Available Statuses:**
+- **In Progress** - Active work
+- **Completed** - Finished
+- **On Hold** - Paused
+- **Cancelled** - Terminated
 
 ---
 
 ## Data Storage
 
-When you create or update projects, data is saved automatically to `projects.json`:
+All data is saved automatically in JSON files:
 
-```json
-[
-  {
-    "Id": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
-    "Name": "Website Redesign",
-    "ClientName": "Acme Corp",
-    "Description": "Update company website with new branding",
-    "Status": "In Progress",
-    "CreatedDate": "2026-03-20T14:30:00",
-    "Deadline": {
-      "Id": "q7r8s9t0-u1v2-w3x4-y5z6-a7b8c9d0e1f2",
-      "ProjectId": "a1b2c3d4-e5f6-7g8h-9i0j-k1l2m3n4o5p6",
-      "DueDate": "2026-04-15T00:00:00",
-      "Description": "Final delivery to client",
-      "IsCompleted": false
-    }
-  }
-]
-```
+- **projects.json** - Project data
+- **clients.json** - Client database
+- **invoices.json** - Invoice records
 
 **Location:** Same folder as the application
 
-**Restart:** When you restart the app, your projects are loaded automatically
+**Automatic:** Data loads when you start, saves when you exit or make changes
+
+**Backup:** Copy these JSON files to backup your data
 
 ---
 
 ## Common Workflows
 
-### Starting a New Project
+### Starting a New Project Workflow
 
-```
 1. Launch application
-2. Select option 1 (Create New Project)
-3. Enter: "E-commerce Website"
-4. Client: "Online Shop Inc"
-5. Description: "Build shopping cart and payment integration"
-6. Project saved!
-7. Select option 3 (Add Deadline)
-8. Choose project #1
-9. Date: 2026-05-01
-10. Description: "Launch date"
-11. Done!
-```
+2. **Add client first** (if new): Option 5
+3. **Create project**: Option 1, select client
+4. **Add deadline**: Option 3
+5. **Create invoice** when ready: Option 7
+6. **Update status** as you work: Option 9
 
-### Checking Your Deadlines
+### Weekly Review Workflow
 
-```
-1. Launch application
-2. Select option 2 (View All Projects)
-3. See all projects with their deadlines
-4. Press Enter to view details if needed
-```
+1. **View upcoming deadlines**: Option 4
+2. **Check invoice status**: Option 8
+3. **Review all projects**: Option 2
+4. **Update completed projects**: Option 9
 
-### Daily Review
+### Client Management Workflow
 
-```
-1. Open app each morning
-2. View all projects (option 2)
-3. Check upcoming deadlines
-4. Plan your day accordingly
-```
+1. **Add new client**: Option 5
+2. **View all clients**: Option 6
+3. **Create project for client**: Option 1
 
 ---
 
 ## Tips
 
-- **Clear names:** Use descriptive project names like "Website Redesign for Acme" instead of "Project1"
-- **Set deadlines early:** Add deadlines when creating projects
-- **Regular reviews:** Check option 2 daily to stay on track
-- **Client info:** Always include client name for easy reference
+✅ **Add clients first** - Create clients before projects  
+✅ **Set deadlines early** - Add deadlines when creating projects  
+✅ **Regular reviews** - Check option 4 (deadlines) daily  
+✅ **Track invoices** - Use option 8 to monitor payments  
+✅ **Update statuses** - Keep project statuses current  
 
 ---
 
 ## Troubleshooting
 
-### "No projects found"
+### "No clients found. Please add a client first!"
 
-This appears when you haven't created any projects yet.
-
-**Solution:** Select option 1 to create your first project.
+**Solution:** Select option 5 to add your first client before creating projects.
 
 ---
 
 ### "Invalid date format"
 
-You entered the date in wrong format.
+**Problem:** Date entered incorrectly.
 
-**Wrong:** `04/15/2026`, `15-04-2026`, `April 15`
+**Correct format:** `yyyy-MM-dd` (Year-Month-Day)
 
-**Correct:** `2026-04-15`
-
-**Format:** `YYYY-MM-DD` (Year-Month-Day)
+**Examples:**
+- ❌ Wrong: `04/15/2026`, `15-04-2026`, `April 15`
+- ✅ Correct: `2026-04-15`
 
 ---
 
 ### "Deadline cannot be in the past"
 
-You tried to set a deadline for a date that already passed.
-
 **Solution:** Choose today's date or a future date.
-
-**Example:**
-- Today is March 20, 2026
-- ❌ `2026-03-15` (past)
-- ✅ `2026-03-20` (today)
-- ✅ `2026-04-15` (future)
 
 ---
 
-### "Invalid project number"
+### "Invoice amount must be greater than zero"
 
-You entered a number that doesn't exist in the list.
-
-**Example:**
-```
-║ 1. Website Redesign
-║ 2. Mobile App
-
-Select project number: 5  ← Invalid! Only 1-2 exist
-```
-
-**Solution:** Enter a number from the displayed list (1 or 2 in this example).
+**Solution:** Enter a positive number (e.g., 1500, not 0 or -100).
 
 ---
 
 ### Data not loading
 
-If your projects don't appear after restart:
-
-1. Check if `projects.json` exists in the application folder
-2. Make sure the file is not corrupted (should contain valid JSON)
-3. Don't edit `projects.json` manually - use the application
+1. Check if JSON files exist in application folder
+2. Ensure files are valid JSON (don't edit manually)
+3. Use the application to modify data
 
 ---
 
-## Next Steps
+## What's New in v2.0.0
 
-After mastering these features, look forward to v2.0.0 which will add:
-- Client management
-- Invoice tracking
-- Project status updates
-- Enhanced reporting
+### New Features
+- ✅ Client management system (FR7, FR8)
+- ✅ Invoice tracking (FR5, FR6)
+- ✅ View upcoming deadlines (FR4)
+- ✅ Update project statuses (FR9)
+
+### Technical Improvements
+- Modular code architecture
+- Comprehensive unit testing (25 tests)
+- Separate data files (projects, clients, invoices)
+- Enhanced error handling
+
+### From v1.0.0
+- Create and manage projects (FR1)
+- View all projects (FR2)
+- Add deadlines to projects (FR3)
+
+---
+
+## Summary of All Features
+
+| # | Feature | Description |
+|---|---------|-------------|
+| FR1 | Create New Project | Add projects with client |
+| FR2 | View All Projects | See project list |
+| FR3 | Add Deadline | Set project deadlines |
+| FR4 | View Upcoming Deadlines | See sorted deadline list |
+| FR5 | Create Invoice | Generate invoices |
+| FR6 | View Invoice Status | Track payments |
+| FR7 | Add New Client | Create client records |
+| FR8 | View All Clients | See client database |
+| FR9 | Update Project Status | Change project status |
+
+---
+
+**Need help?** Check the Development Documentation or Deployment Documentation on the wiki.
